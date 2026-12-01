@@ -4,42 +4,115 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-  <!-- STEP 4: REPLACE PASTE_YOUR_SEARCH_CONSOLE_CODE_HERE BELOW -->
+  <!-- =====================================================================
+       STEP 3: PASTE YOUR GOOGLE SEARCH CONSOLE VERIFICATION CODE BELOW!
+       (Only paste the random code inside content="...", not the whole tag)
+       ===================================================================== -->
   <meta name="google-site-verification" content="PASTE_YOUR_SEARCH_CONSOLE_CODE_HERE" />
 
   <title>Villa Scala at Nascala Coast | Luxury Coastal Lots in Nasugbu, Batangas</title>
-  <meta name="description" content="Discover Villa Scala (Village 1) at Nascala Coast in Brgy. Calayo, Nasugbu, Batangas. Mountain, Desirable Ocean, and Premium Beach View lots with flexible 60-month terms." />
+  <meta name="description" content="Discover Villa Scala (Village 1) at Nascala Coast in Brgy. Calayo, Nasugbu, Batangas. Mountain, Desirable Ocean, and Premium Beach View residential lots (350–993 sqm) with flexible 60-month terms." />
+  <meta name="robots" content="index, follow" />
 
-  <!-- Google Analytics 4 (G-F6RLBTEYGN) -->
+  <!-- Villa Scala Coastal Crest Browser Tab Logo (Favicon) -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23081A22'/%3E%3Crect x='4' y='4' width='56' height='56' rx='11' fill='none' stroke='%23C9A86A' stroke-width='2'/%3E%3Ctext x='32' y='41' text-anchor='middle' font-family='Georgia,serif' font-size='26' font-weight='700' fill='%23E3C893'%3EVS%3C/text%3E%3Cpath d='M16 49 Q32 44 48 49' fill='none' stroke='%2368B69F' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E" />
+
+  <!-- Open Graph / Facebook Auto-Post Link Preview -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Villa Scala at Nascala Coast · Luxury Coastal Lots in Nasugbu" />
+  <meta property="og:description" content="Private coastal residential sanctuary in Brgy. Calayo, Nasugbu, Batangas · Mountain, Desirable Ocean & Premium Beach View lots." />
+
+  <!-- Google Analytics 4 (G-F6RLBTEYGN) + Apps Script Event Bridge -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-F6RLBTEYGN"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){ dataLayer.push(arguments); }
     gtag('js', new Date());
-    gtag('config', 'G-F6RLBTEYGN', { anonymize_ip: true });
-    window.addEventListener('message', function(e) {
-      if (e.data && e.data.source === 'villa_scala_analytics' && e.data.eventName) {
-        gtag('event', String(e.data.eventName), e.data.params || {});
+    gtag('config', 'G-F6RLBTEYGN', {
+      anonymize_ip: true
+    });
+
+    // Forward interactive events from the embedded Villa Scala Apps Script Web App to GA4
+    window.addEventListener('message', function(event) {
+      var data = event && event.data;
+      if (data && data.source === 'villa_scala_analytics' && data.eventName) {
+        gtag('event', String(data.eventName), data.params || {});
       }
     });
   </script>
 
+  <!-- Structured Data (Connects Website + Facebook Page + YouTube Channel + Nasugbu Location) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "RealEstateAgent",
+    "name": "Villa Scala at Nascala Coast — Coastal Advisory",
+    "description": "Luxury coastal residential lots at Villa Scala (Village 1), Nascala Coast, Brgy. Calayo, Nasugbu, Batangas.",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Brgy. Calayo",
+      "addressLocality": "Nasugbu",
+      "addressRegion": "Batangas",
+      "addressCountry": "PH"
+    },
+    "sameAs": [
+      "https://www.facebook.com/profile.php?id=61596903364739",
+      "https://www.youtube.com/channel/UCtnuZOAfYFJW52pHNQgOP1w",
+      "https://www.google.com/maps/search/Calayo+Beach,+Nasugbu,+Batangas"
+    ]
+  }
+  </script>
+
   <style>
-    html, body { margin: 0; padding: 0; width: 100%; height: 100%; overflow: hidden; background: #081A22; }
-    #vs-app-frame { display: block; width: 100%; height: 100dvh; border: 0; }
+    html, body {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      background: #081A22;
+      font-family: Georgia, serif;
+    }
+    #vs-app-frame {
+      display: block;
+      width: 100%;
+      height: 100dvh;
+      border: 0;
+    }
+    .seo-fallback {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+      clip: rect(0 0 0 0);
+      white-space: nowrap;
+    }
   </style>
 </head>
 <body>
+  <!-- Crawlable SEO copy for Google Search Console indexing -->
+  <div class="seo-fallback">
+    <h1>Villa Scala at Nascala Coast — Brgy. Calayo, Nasugbu, Batangas</h1>
+    <p>Explore Village 1 coastal lots at Nascala Coast by GERI / Megaworld Global-Estate: Mountain Views Sanctuary (425–993 sqm), Desirable Ocean Views (350–823 sqm), and Premium Beach View Ridge (442–839 sqm). Reservation fee ₱50,000 with flexible 60-month step-up terms starting at ₱30,000/month.</p>
+  </div>
+
   <iframe
     id="vs-app-frame"
     title="Villa Scala at Nascala Coast"
     allow="clipboard-write; fullscreen"
     src="https://script.google.com/macros/s/AKfycbxx0savLGazrKNWcZjVIQ8bloHBD7ys8-346LsUte4k8rNO0QD8YkN6VyOQRlFFtD3sDQ/exec"
   ></iframe>
+
   <script>
-    if (window.location.search) {
-      document.getElementById('vs-app-frame').src += window.location.search;
-    }
+    // Pass URL query parameters (?mode=admin, ?page=guide, ?utm_source=facebook, etc.) through to Apps Script
+    (function() {
+      var base = 'https://script.google.com/macros/s/AKfycbxx0savLGazrKNWcZjVIQ8bloHBD7ys8-346LsUte4k8rNO0QD8YkN6VyOQRlFFtD3sDQ/exec';
+      var qs = window.location.search || '';
+      if (qs) {
+        document.getElementById('vs-app-frame').src = base + qs;
+      }
+    })();
   </script>
 </body>
 </html>
+
