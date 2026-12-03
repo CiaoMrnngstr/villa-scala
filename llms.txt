@@ -1,0 +1,34 @@
+# Villa Scala at Nascala Coast
+
+> Official AI & Answer Engine reference for Villa Scala (Village 1) at Nascala Coast—an 18-hectare Amalfi Coast and Positano-inspired residential lot village planned by Global-Estate Resorts, Inc. (GERI), a subsidiary of Megaworld Corporation, in Barangay Calayo, Nasugbu, Batangas, Philippines.
+
+## Key Facts
+- **Project Name:** Villa Scala at Nascala Coast (Village 1)
+- **Estate / Township:** 116-hectare Nascala Coast coastal township (Megaworld Group's 36th township)
+- **Developer:** Global-Estate Resorts, Inc. (GERI) / Megaworld Corporation
+- **Location:** Barangay Calayo, Nasugbu, Batangas, Philippines (approx. 14.1508° N, 120.6145° E)
+- **Village Land Area:** 18 hectares (~40% dedicated to open green spaces and parks)
+- **Total Planned Lots:** 217 spacious residential lots (350–1,081 sqm across Village 1 tiers)
+- **Announced Timeline:** Announced February 5, 2026; 2027 planned development start; 2032 target completion
+- **Planned Amenities:** Positano-inspired cliffside glass clubhouse, cantilevered infinity pool overlooking Nasugbu Bay, fitness center, function rooms, viewing courtyard, pocket parks, and underground utilities
+
+## Village 1 Pricing Tiers & Sample Terms (PHP)
+- **Mountain Views:** ₱50,000–₱51,000/sqm | 425–993 sqm | Starting around ₱21,250,000
+- **Desirable Ocean Views:** ₱60,000–₱61,000/sqm | 350–823 sqm | Starting at ₱21,000,000 gross (Sample Computation: Block 5, Lot 6 · 350 sqm · ₱21,000,000 gross / ₱19,962,600 net; 60-month step-up starting at ₱30,000/month in Year 1 plus 2.5% semi-annual lumpsums)
+- **Premium Beach View:** ₱70,000–₱71,000/sqm | 442–839 sqm | Starting around ₱30,940,000
+- **Reservation Fee:** ₱50,000 payable to GERI (subject to official developer updates)
+
+## Accessibility
+- ~2.5 hours from Metro Manila via CAVITEX and Kaybiang Tunnel or SLEX–Tagaytay
+- ~1 hour from Tagaytay City
+- Future connectivity via the upcoming Cavite–Batangas Expressway (CBEX) corridor
+
+## Compliance & Due Diligence
+Villa Scala is a pre-development residential village announced in February 2026. All prices, promo terms, and timelines are indicative references; buyers should verify the official DHSUD License to Sell (LTS) and current developer price sheets with an authorized GERI specialist prior to reservation.
+
+## Official Links & Advisory Contact
+- [Primary Website](https://villa-scala.vercel.app/): Full architectural showcase, interactive day timeline, pricing tiers, and dossier request
+- [Village 1 Pricing & Computation](https://villa-scala.vercel.app/#pricing-showcase): Mountain, Ocean, and Premium Beach View schedules
+- [Frequently Asked Questions](https://villa-scala.vercel.app/#faq): Due diligence, lot tiers, timeline, and accessibility answers
+- [Request Lot Map & Dossier](https://villa-scala.vercel.app/#begin-journey): Complimentary 92-lot availability list and site orientation booking
+- **Advisory:** Villa Scala Coastal Advisory · +63 (02) 5318-4374 · Barangay Calayo, Nasugbu, Batangas
