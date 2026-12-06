@@ -308,17 +308,22 @@
     id="vs-app-frame"
     title="Villa Scala at Nascala Coast"
     allow="clipboard-write; fullscreen"
-    src="https://script.google.com/macros/s/AKfycbxx0savLGazrKNWcZjVIQ8bloHBD7ys8-346LsUte4k8rNO0QD8YkN6VyOQRlFFtD3sDQ/exec"
   ></iframe>
 
   <script>
-    // Pass URL query parameters (?mode=admin, ?page=guide, ?utm_source=facebook, etc.) through to Apps Script
+    // Set iframe src once (prevents double-loading landing page before ?mode=admin, and supports /admin too)
     (function() {
       var base = 'https://script.google.com/macros/s/AKfycbxx0savLGazrKNWcZjVIQ8bloHBD7ys8-346LsUte4k8rNO0QD8YkN6VyOQRlFFtD3sDQ/exec';
-      var qs = window.location.search || '';
-      if (qs) {
-        document.getElementById('vs-app-frame').src = base + qs;
+      var params = new URLSearchParams(window.location.search || '');
+      var path = (window.location.pathname || '').replace(/\/+$/, '');
+      if (path === '/admin' && !params.get('mode')) {
+        params.set('mode', 'admin');
       }
+      if ((params.get('mode') || '').toLowerCase() === 'admin') {
+        document.title = 'Villa Scala · Admin & Sales Agent Portal';
+      }
+      var qs = params.toString();
+      document.getElementById('vs-app-frame').src = qs ? (base + '?' + qs) : base;
     })();
   </script>
 </body>
