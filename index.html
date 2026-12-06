@@ -304,6 +304,7 @@
     </section>
   </main>
 
+  <!-- src is assigned once below so ?mode=admin and /admin never double-load the landing page -->
   <iframe
     id="vs-app-frame"
     title="Villa Scala at Nascala Coast"
@@ -311,19 +312,24 @@
   ></iframe>
 
   <script>
-    // Set iframe src once (prevents double-loading landing page before ?mode=admin, and supports /admin too)
     (function() {
       var base = 'https://script.google.com/macros/s/AKfycbxx0savLGazrKNWcZjVIQ8bloHBD7ys8-346LsUte4k8rNO0QD8YkN6VyOQRlFFtD3sDQ/exec';
-      var params = new URLSearchParams(window.location.search || '');
-      var path = (window.location.pathname || '').replace(/\/+$/, '');
-      if (path === '/admin' && !params.get('mode')) {
-        params.set('mode', 'admin');
+      var path = window.location.pathname || '/';
+      var qs = window.location.search || (/^\/admin\/?$/i.test(path) ? '?mode=admin' : '');
+      var isAdmin = /[?&](mode|page)=admin\b/i.test(qs) || /^\/admin\/?$/i.test(path);
+      var frame = document.getElementById('vs-app-frame');
+
+      // In Admin mode, omit allow-top-navigation so the Apps Script iframe can never drop ?mode=admin
+      // and kick staff back to the public landing page (e.g., on form submit / Messenger reply).
+      // Public pages remain unsandboxed so the footer Staff Portal link and Shift+Alt+A shortcut work.
+      if (isAdmin) {
+        frame.setAttribute(
+          'sandbox',
+          'allow-scripts allow-same-origin allow-forms allow-popups allow-popups-to-escape-sandbox allow-modals allow-downloads'
+        );
       }
-      if ((params.get('mode') || '').toLowerCase() === 'admin') {
-        document.title = 'Villa Scala · Admin & Sales Agent Portal';
-      }
-      var qs = params.toString();
-      document.getElementById('vs-app-frame').src = qs ? (base + '?' + qs) : base;
+
+      frame.src = base + qs;
     })();
   </script>
 </body>
