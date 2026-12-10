@@ -13,7 +13,7 @@
 
 const DEFAULT_GAS_WEB_APP_URL =
   process.env.GAS_WEB_APP_URL ||
-  'https://script.google.com/macros/s/AKfycbxx0savLGazrKNWcZjVIQ8bloHBD7ys8-346LsUte4k8rNO0QD8YkN6VyOQRlFFtD3sDQ/exec';
+  'https://script.google.com/macros/s/AKfycbxBDspE4Q8VER20DgAB4N22BvKsQMBWciYcmPY4nH63Nph76B97OZMAZMpZ0md4Zuv2XQ/exec';
 
 const DEFAULT_VERIFY_TOKEN = process.env.FB_VERIFY_TOKEN || 'villascala_verify_2026';
 
