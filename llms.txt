@@ -27,8 +27,8 @@
 Villa Scala is a pre-development residential village announced in February 2026. All prices, promo terms, and timelines are indicative references; buyers should verify the official DHSUD License to Sell (LTS) and current developer price sheets with an authorized GERI specialist prior to reservation.
 
 ## Official Links & Advisory Contact
-- [Primary Website](https://villa-scala.vercel.app/): Full architectural showcase, interactive day timeline, pricing tiers, and dossier request
-- [Village 1 Pricing & Computation](https://villa-scala.vercel.app/#pricing-showcase): Mountain, Ocean, and Premium Beach View schedules
-- [Frequently Asked Questions](https://villa-scala.vercel.app/#faq): Due diligence, lot tiers, timeline, and accessibility answers
-- [Request Lot Map & Dossier](https://villa-scala.vercel.app/#begin-journey): Complimentary 92-lot availability list and site orientation booking
+- [Primary Website](https://villa-scala-by-innersparc.vercel.app/): Full architectural showcase, interactive day timeline, pricing tiers, and dossier request
+- [Village 1 Pricing & Computation](https://villa-scala-by-innersparc.vercel.app/#pricing-showcase): Mountain, Ocean, and Premium Beach View schedules
+- [Frequently Asked Questions](https://villa-scala-by-innersparc.vercel.app/#faq): Due diligence, lot tiers, timeline, and accessibility answers
+- [Request Lot Map & Dossier](https://villa-scala-by-innersparc.vercel.app/#begin-journey): Complimentary 92-lot availability list and site orientation booking
 - **Advisory:** Villa Scala Coastal Advisory · +63 (02) 5318-4374 · Barangay Calayo, Nasugbu, Batangas
