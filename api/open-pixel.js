@@ -1,6 +1,6 @@
 /**
  * Villa Scala — Email Open-Rate 1x1 Transparent GIF Pixel Endpoint
- * Route: https://villa-scala.vercel.app/api/open-pixel?tid=<TRACKING_ID>
+ * Route: https://villa-scala-by-innersparc.vercel.app/api/open-pixel?tid=<TRACKING_ID>
  *
  * Why Vercel + Google Apps Script:
  * Gmail & Apple Mail image proxies require a genuine binary `Content-Type: image/gif`
@@ -11,7 +11,7 @@
 
 const DEFAULT_GAS_WEB_APP_URL =
   process.env.GAS_WEB_APP_URL ||
-  'https://script.google.com/macros/s/AKfycbxx0savLGazrKNWcZjVIQ8bloHBD7ys8-346LsUte4k8rNO0QD8YkN6VyOQRlFFtD3sDQ/exec';
+  'https://script.google.com/macros/s/AKfycbxBDspE4Q8VER20DgAB4N22BvKsQMBWciYcmPY4nH63Nph76B97OZMAZMpZ0md4Zuv2XQ/exec';
 
 // Valid 43-byte 1x1 transparent GIF89a
 const TRANSPARENT_GIF_BUFFER = Buffer.from(
