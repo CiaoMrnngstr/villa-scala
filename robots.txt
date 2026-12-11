@@ -1,6 +1,8 @@
 # Villa Scala at Nascala Coast — Search & AI Engine Discovery Policy
 User-agent: *
 Allow: /
+Disallow: /*?mode=admin
+Disallow: /admin
 
 # Explicitly welcome AI Search & Answer Engines (AEO / GEO)
 User-agent: Googlebot
@@ -30,5 +32,5 @@ Allow: /
 User-agent: Bingbot
 Allow: /
 
-Sitemap: https://villa-scala.vercel.app/sitemap.xml
-# AI / LLM Fact Sheet: https://villa-scala.vercel.app/llms.txt
+Sitemap: https://villa-scala-by-innersparc.vercel.app/sitemap.xml
+# AI / LLM Fact Sheet: https://villa-scala-by-innersparc.vercel.app/llms.txt
