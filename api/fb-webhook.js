@@ -1,7 +1,7 @@
 /**
  * Villa Scala — Meta Messenger & Lead Ads Webhook Bridge -> Sales Agent Router
  * Callback URL for Meta App Dashboard:
- *   https://villa-scala.vercel.app/api/fb-webhook
+ *   https://villa-scala-by-innersparc.vercel.app/api/fb-webhook
  *
  * Default Verify Token (override via Vercel env `FB_VERIFY_TOKEN`):
  *   villascala_verify_2026
@@ -45,7 +45,7 @@ module.exports = async function handler(req, res) {
     return res.status(200).json({
       ok: true,
       service: 'Villa Scala Meta Messenger <-> Sales Agent Webhook Bridge',
-      callbackUrl: 'https://villa-scala.vercel.app/api/fb-webhook',
+      callbackUrl: 'https://villa-scala-by-innersparc.vercel.app/api/fb-webhook',
       ready: true
     });
   }
